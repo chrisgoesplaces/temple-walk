@@ -6,8 +6,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#0c1510">
 <title>The Temple Walk</title>
-  <script type="module" crossorigin src="./assets/index-BZDd14gf.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DzZ43cv7.css">
+  <script type="module" crossorigin src="./assets/index-Cjnxv5vG.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index--9R4CkCo.css">
 </head>
 <body>
 <canvas id="view" aria-label="The jungle temple. Drag to look around."></canvas>
@@ -64,9 +64,14 @@
   <div class="row"><button id="readOrder" class="listen voice">Read to me</button></div>
 </dialog>
 
+<dialog id="end" class="reader" aria-labelledby="endTitle">
+  <h2 id="endTitle">The End</h2>
+  <p id="ending"></p>
+  <div class="row"><button id="again">Walk again</button><button id="endJournal" class="listen">My notebook</button><button id="readEnding" class="listen voice">Read to me</button></div>
+</dialog>
+
 <dialog id="journal" class="reader" aria-labelledby="journalTitle">
   <h2 id="journalTitle">My notebook</h2>
-  <p id="ending" hidden></p>
   <ol id="entries"></ol>
   <p class="credit"><a href="https://poly.pizza/m/66d-mKAgF17" target="_blank" rel="noopener">Capybara</a> by Poly by Google, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>, via Poly Pizza. Lighting and movement added.</p>
   <button id="closeJournal">Close</button>
