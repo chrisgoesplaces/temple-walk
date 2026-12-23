@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#0c1510">
+<title>The Temple Walk</title>
+  <script type="module" crossorigin src="./assets/index-cxhfNr0Q.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DzZ43cv7.css">
+</head>
+<body>
+<canvas id="view" aria-label="The jungle temple. Drag to look around."></canvas>
+<div id="mist" aria-hidden="true"></div>
+<div id="markers"></div>
+
+<section id="title" class="screen">
+  <h1>The Temple Walk</h1>
+  <p id="titleText">Grandma left you her notebook. Nine animals here know an old story. Can you find them all and read it?</p>
+  <button id="readTitle" class="listen voice">Read to me</button>
+  <fieldset id="levels"><legend>Pick your story</legend></fieldset>
+  <button id="begin" disabled>Loading the valley…</button>
+</section>
+
+<div id="hud" hidden>
+  <p id="prompt" role="status"></p>
+  <div id="walk">
+    <button id="back" aria-label="Walk back">Back</button>
+    <button id="forward" aria-label="Walk forward">Walk</button>
+  </div>
+  <button id="mute" aria-pressed="false">Sound on</button>
+  <button id="openJournal">Notebook <span id="count"></span></button>
+</div>
+
+<dialog id="note" class="reader" aria-labelledby="noteTitle">
+  <h2 id="noteTitle"></h2>
+  <div id="readStep">
+    <p id="clueHint" role="status" hidden>Good try! Read the gold line again.</p>
+    <div id="noteStory"></div>
+    <div class="row"><button id="toQuestion">I read it!</button><button id="readStory" class="listen voice">Read to me</button></div>
+  </div>
+  <div id="askStep" hidden>
+    <p id="questionCount" class="factLabel" role="status"></p>
+    <p id="question" tabindex="-1"></p>
+    <div id="answers"></div>
+    <div class="row"><button id="lookBack" class="listen">Look back</button><button id="readQuestion" class="listen voice">Read to me</button></div>
+  </div>
+  <div id="yesStep" hidden>
+    <p class="yes" role="status"><span id="praise"></span></p>
+    <p id="yesAnswer"></p>
+    <div id="yesMore"><div class="row"><button id="nextQuestion">Next question</button></div></div>
+    <div id="yesDone">
+    <p class="factLabel">True fact</p>
+    <p id="noteFact"></p>
+    <div class="row"><button id="closeNote">Keep going!</button><button id="listen" class="listen">Hear the song</button><button id="readFact" class="listen voice">Read to me</button></div>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="order" class="reader" aria-labelledby="orderTitle">
+  <h2 id="orderTitle">Tell the story!</h2>
+  <p id="orderHint" role="status"></p>
+  <div id="orderCards"></div>
+  <div class="row"><button id="readOrder" class="listen voice">Read to me</button></div>
+</dialog>
+
+<dialog id="journal" class="reader" aria-labelledby="journalTitle">
+  <h2 id="journalTitle">My notebook</h2>
+  <p id="ending" hidden></p>
+  <ol id="entries"></ol>
+  <p class="credit"><a href="https://poly.pizza/m/66d-mKAgF17" target="_blank" rel="noopener">Capybara</a> by Poly by Google, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>, via Poly Pizza. Lighting and movement added.</p>
+  <button id="closeJournal">Close</button>
+</dialog>
+</body>
+</html>
